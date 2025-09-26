@@ -1,0 +1,90 @@
+body {
+    background-color: #76b166
+}
+:root{
+    --cor-principal:#397c4a;
+    --cor-secundaria: #9FC490;
+    --cor-destaque: #9FC490;
+    --branco: white;
+    --preto: hsl(137, 56%, 25%);
+}
+.cabeçalho{
+    background-color: var(--cor-principal);
+    color: var(--branco);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 3%;
+    padding: 2%;
+}
+
+.banner{
+    width: 1360px;
+}
+
+.titulo {
+    color: var(--preto);
+    font-size: 10.0em;
+    font-weight: bolder;
+    font-variant: small-caps;
+    text-align: center;
+    line-height: 3%;
+
+}
+
+.titulo2{
+    color: #130b13;
+    font-size: 5.0em;
+    text-align: center;
+    line-height: 2%;
+}
+
+p {
+    font-size: 30px;
+    background-color: #9dcf8f;
+    color:#130b13;
+}
+.image {
+    border-radius: 2.0mm;
+    width: 335px;
+}
+.logo {
+    width: 600px;
+
+}
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-weight: 45px;
+}
+
+.menu a:hover{
+    color: white;
+}
+
+.centro{
+    font-size: 35px;
+    text-align: center;
+}
+
+.b1{
+    font-size: 45px;
+    color: #070707;
+    margin: 3rem 1rem 2rem;
+}
+
+.b2{
+    font-size: 35px;
+    color: #135222;
+}
+
+.b3{
+    font-size: 30px;
+}
